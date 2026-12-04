@@ -1,2 +1,2 @@
 # VANDHAR-VILLAGE-APP
-Vandhar Village Digital App - Rajasth
+Vandhar Village Digital App - Rajasthan 
